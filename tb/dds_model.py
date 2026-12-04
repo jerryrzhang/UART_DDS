@@ -43,8 +43,7 @@ def generate_array(ftw, n):
     #     if count == 1023:
     #         count = 0
     #         quadrant = (quadrant + 1) % 4
-    print(output)
     return output
 
 if __name__ == "__main__":
-    generate_array(2 ** 32 // 64, 600)
+    generate_array(2 ** 32 // 32, 600)
